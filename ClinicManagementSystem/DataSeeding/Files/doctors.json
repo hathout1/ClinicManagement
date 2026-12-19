@@ -1,0 +1,42 @@
+[
+  {
+    "FullName": "Ahmed Mohamed",
+    "Email": "ahmed.mohamed@clinic.com",
+    "Phone": "01012345678",
+    "Title": 1,
+    "YearsOfExperience": 12,
+    "ClinicId": 1
+  },
+  {
+    "FullName": "Mona Hassan",
+    "Email": "mona.hassan@clinic.com",
+    "Phone": "01123456789",
+    "Title": 2,
+    "YearsOfExperience": 7,
+    "ClinicId": 2
+  },
+  {
+    "FullName": "Omar Ali",
+    "Email": "omar.ali@clinic.com",
+    "Phone": "01234567890",
+    "Title": 3,
+    "YearsOfExperience": 3,
+    "ClinicId": 3
+  },
+  {
+    "FullName": "Sara Ibrahim",
+    "Email": "sara.ibrahim@clinic.com",
+    "Phone": "01512345678",
+    "Title": 1,
+    "YearsOfExperience": 15,
+    "ClinicId": 4
+  },
+  {
+    "FullName": "Youssef Mahmoud",
+    "Email": "youssef.mahmoud@clinic.com",
+    "Phone": "01098765432",
+    "Title": 2,
+    "YearsOfExperience": 5,
+    "ClinicId": 5
+  }
+]
